@@ -1,0 +1,4 @@
+Invoking command in '/home/ivan/robot_ws/build/melfa_rv2sdb_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ivan/robot_ws/build/melfa_rv2sdb_description -- -j16 -l16
+Invoked command in '/home/ivan/robot_ws/build/melfa_rv2sdb_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ivan/robot_ws/build/melfa_rv2sdb_description -- -j16 -l16
+Invoking command in '/home/ivan/robot_ws/build/melfa_rv2sdb_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ivan/robot_ws/build/melfa_rv2sdb_description
+Invoked command in '/home/ivan/robot_ws/build/melfa_rv2sdb_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ivan/robot_ws/build/melfa_rv2sdb_description

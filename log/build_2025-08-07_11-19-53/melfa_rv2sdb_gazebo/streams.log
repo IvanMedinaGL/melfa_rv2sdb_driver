@@ -1,0 +1,23 @@
+[0.027s] Invoking command in '/home/ivan/robot_ws/build/melfa_rv2sdb_gazebo': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ivan/robot_ws/src/melfa_rv2sdb_gazebo -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ivan/robot_ws/install/melfa_rv2sdb_gazebo
+[0.040s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.155s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[10.372s] [31mCMake Error at CMakeLists.txt:10 (find_package):
+[10.372s]   By not providing "Findgazebo_ros.cmake" in CMAKE_MODULE_PATH this project
+[10.373s]   has asked CMake to find a package configuration file provided by
+[10.373s]   "gazebo_ros", but CMake did not find one.
+[10.373s] 
+[10.373s]   Could not find a package configuration file provided by "gazebo_ros" with
+[10.373s]   any of the following names:
+[10.373s] 
+[10.374s]     gazebo_rosConfig.cmake
+[10.374s]     gazebo_ros-config.cmake
+[10.374s] 
+[10.374s]   Add the installation prefix of "gazebo_ros" to CMAKE_PREFIX_PATH or set
+[10.375s]   "gazebo_ros_DIR" to a directory containing one of the above files.  If
+[10.375s]   "gazebo_ros" provides a separate development package or SDK, be sure it has
+[10.375s]   been installed.
+[10.376s] 
+[10.376s] [0m
+[10.376s] -- Configuring incomplete, errors occurred!
+[10.377s] See also "/home/ivan/robot_ws/build/melfa_rv2sdb_gazebo/CMakeFiles/CMakeOutput.log".
+[10.383s] Invoked command in '/home/ivan/robot_ws/build/melfa_rv2sdb_gazebo' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ivan/robot_ws/src/melfa_rv2sdb_gazebo -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ivan/robot_ws/install/melfa_rv2sdb_gazebo

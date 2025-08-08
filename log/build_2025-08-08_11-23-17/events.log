@@ -1,0 +1,179 @@
+[0.000000] (-) TimerEvent: {}
+[0.000602] (-) JobUnselected: {'identifier': 'melfa_rv2sdb_description'}
+[0.000724] (-) JobUnselected: {'identifier': 'melfa_rv2sdb_driver'}
+[0.000814] (melfa_rv2sdb_gazebo) JobQueued: {'identifier': 'melfa_rv2sdb_gazebo', 'dependencies': OrderedDict()}
+[0.000976] (melfa_rv2sdb_gazebo) JobStarted: {'identifier': 'melfa_rv2sdb_gazebo'}
+[0.016761] (melfa_rv2sdb_gazebo) JobProgress: {'identifier': 'melfa_rv2sdb_gazebo', 'progress': 'cmake'}
+[0.017730] (melfa_rv2sdb_gazebo) Command: {'cmd': ['/usr/bin/cmake', '/home/ivan/robot_ws/src/melfa_rv2sdb_gazebo', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/ivan/robot_ws/install/melfa_rv2sdb_gazebo'], 'cwd': '/home/ivan/robot_ws/build/melfa_rv2sdb_gazebo', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('MESA_D3D12_DEFAULT_ADAPTER_NAME', 'NVIDIA'), ('USER', 'ivan'), ('GIT_ASKPASS', '/home/ivan/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/git/dist/askpass.sh'), ('__GLX_VENDOR_LIBRARY_NAME', 'nvidia'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'update-motd'), ('HOME', '/home/ivan'), ('OLDPWD', '/home/ivan/robot_ws'), ('TERM_PROGRAM_VERSION', '1.103.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-3c73fed9-c3c0-4d5d-b8b4-e67bf3c47792.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/ivan/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/ivan/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/node'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/home/ivan/.vscode-server/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/libs/debugpy'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/ivan/robot_ws/install:/home/ivan/px4_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ivan'), ('__VK_LAYER_NV_optimus', 'NVIDIA_only'), ('NAME', 'MSI'), ('WSL_INTEROP', '/run/WSL/444_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('LIBGL_ALWAYS_INDIRECT', '0'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/ivan/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/bin/remote-cli:/home/ivan/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files/Python312/Scripts/:/mnt/c/Program Files/Python312/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/Polyspace/R2021a/runtime/win64:/mnt/c/Program Files/Polyspace/R2021a/bin:/mnt/c/Program Files/Polyspace/R2021a/polyspace/bin:/mnt/c/Program Files/Microsoft SQL Server/Client SDK/ODBC/110/Tools/Binn/:/mnt/c/Program Files (x86)/Windows Kits/8.1/Windows Performance Toolkit/:/mnt/c/Program Files/Calibre2/:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/Arduino CLI/:/mnt/c/Strawberry/c/bin:/mnt/c/Strawberry/perl/site/bin:/mnt/c/Strawberry/perl/bin:/mnt/c/Program Files (x86)/GnuWin32/bin:/mnt/c/Program Files/Wolfram Research/WolframScript/:/mnt/c/Program Files/Microsoft SQL Server/150/Tools/Binn/:/mnt/c/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/:/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/:/mnt/c/Program Files/NVIDIA Corporation/Nsight Compute 2022.3.0/:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR:/mnt/c/Program Files/nodejs/:/mnt/c/php/:/mnt/c/ProgramData/ComposerSetup/bin:/mnt/c/BioTime/zkeco_dlls:/mnt/c/BioTime/pgsql/bin:/mnt/c/BioTime/tools/wkhtmltox/bin:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/BioTime/Python27:/mnt/c/BioTime/Python27/Scripts:/mnt/c/BioTime/Python27/Library/bin:/mnt/c/msys64/ucrt64/bin:/mnt/c/Program Files/PowerShell/7/:/mnt/c/Program Files/dotnet/:/mnt/c/Users/1v4nj/scoop/shims:/mnt/c/Users/1v4nj/AppData/Local/Programs/Python/Python312/Scripts/:/mnt/c/Users/1v4nj/AppData/Local/Programs/Python/Python312/:/mnt/c/Users/1v4nj/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/1v4nj/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/1v4nj/AppData/Local/Programs/MiKTeX/miktex/bin/x64/:/mnt/c/Users/1v4nj/AppData/Roaming/Programs/Zero Install:/mnt/c/Users/1v4nj/.dotnet/tools:/mnt/c/Users/1v4nj/AppData/Local/Programs/Ollama:/mnt/c/Users/1v4nj/AppData/Local/Pandoc/:/mnt/c/Users/1v4nj/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/1v4nj/AppData/Roaming/npm:/mnt/c/Users/1v4nj/AppData/Roaming/Composer/vendor/bin:/mnt/c/Users/1v4nj/AppData/Local/GitHubDesktop/bin:/mnt/c/Users/1v4nj/AppData/Roaming/Python/Python312/Scripts:/snap/bin:/home/ivan/.vscode-server/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/scripts/noConfigScripts:/home/ivan/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/ivan/.vscode-server/extensions/ms-python.debugpy-2025.10.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-5bf743ac6c6acd36.txt'), ('LANG', 'es_MX.UTF-8'), ('__NV_PRIME_RENDER_OFFLOAD', '1'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-ec29a754f6.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/ivan/robot_ws/install/melfa_rv2sdb_description:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GALLIUM_DRIVER', 'd3d12'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('GIT_PAGER', 'cat'), ('PWD', '/home/ivan/robot_ws/build/melfa_rv2sdb_gazebo'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/ivan/robot_ws/install/melfa_rv2sdb_description:/opt/ros/humble'), ('WSLENV', 'VSCODE_WSL_EXT_LOCATION/up')]), 'shell': False}
+[0.083988] (melfa_rv2sdb_gazebo) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.099663] (-) TimerEvent: {}
+[0.200353] (-) TimerEvent: {}
+[0.211091] (melfa_rv2sdb_gazebo) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.270584] (melfa_rv2sdb_gazebo) StdoutLine: {'line': b'-- Found ros_gz_sim: 0.244.20 (/opt/ros/humble/share/ros_gz_sim/cmake)\n'}
+[0.300702] (-) TimerEvent: {}
+[0.401248] (-) TimerEvent: {}
+[0.501702] (-) TimerEvent: {}
+[0.602159] (-) TimerEvent: {}
+[0.636232] (melfa_rv2sdb_gazebo) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.643326] (melfa_rv2sdb_gazebo) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.656080] (melfa_rv2sdb_gazebo) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.674165] (melfa_rv2sdb_gazebo) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.701000] (melfa_rv2sdb_gazebo) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.702256] (-) TimerEvent: {}
+[0.773394] (melfa_rv2sdb_gazebo) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.778279] (melfa_rv2sdb_gazebo) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.803189] (-) TimerEvent: {}
+[0.904297] (-) TimerEvent: {}
+[1.004722] (-) TimerEvent: {}
+[1.105353] (-) TimerEvent: {}
+[1.205818] (-) TimerEvent: {}
+[1.307069] (-) TimerEvent: {}
+[1.408980] (-) TimerEvent: {}
+[1.510744] (-) TimerEvent: {}
+[1.612474] (-) TimerEvent: {}
+[1.714100] (-) TimerEvent: {}
+[1.815624] (-) TimerEvent: {}
+[1.916181] (-) TimerEvent: {}
+[2.016582] (-) TimerEvent: {}
+[2.118320] (-) TimerEvent: {}
+[2.221246] (-) TimerEvent: {}
+[2.321919] (-) TimerEvent: {}
+[2.425644] (-) TimerEvent: {}
+[2.529330] (-) TimerEvent: {}
+[2.630140] (-) TimerEvent: {}
+[2.733803] (-) TimerEvent: {}
+[2.837466] (-) TimerEvent: {}
+[2.938488] (-) TimerEvent: {}
+[3.042146] (-) TimerEvent: {}
+[3.144058] (-) TimerEvent: {}
+[3.244772] (-) TimerEvent: {}
+[3.345228] (-) TimerEvent: {}
+[3.446855] (-) TimerEvent: {}
+[3.547332] (-) TimerEvent: {}
+[3.648746] (-) TimerEvent: {}
+[3.749197] (-) TimerEvent: {}
+[3.850584] (-) TimerEvent: {}
+[3.951044] (-) TimerEvent: {}
+[4.051407] (-) TimerEvent: {}
+[4.152318] (-) TimerEvent: {}
+[4.256056] (-) TimerEvent: {}
+[4.359772] (-) TimerEvent: {}
+[4.461603] (-) TimerEvent: {}
+[4.563780] (-) TimerEvent: {}
+[4.666296] (-) TimerEvent: {}
+[4.766626] (-) TimerEvent: {}
+[4.867077] (-) TimerEvent: {}
+[4.967385] (-) TimerEvent: {}
+[5.067681] (-) TimerEvent: {}
+[5.167966] (-) TimerEvent: {}
+[5.268282] (-) TimerEvent: {}
+[5.368577] (-) TimerEvent: {}
+[5.468873] (-) TimerEvent: {}
+[5.569163] (-) TimerEvent: {}
+[5.669448] (-) TimerEvent: {}
+[5.769753] (-) TimerEvent: {}
+[5.870148] (-) TimerEvent: {}
+[5.970441] (-) TimerEvent: {}
+[6.070769] (-) TimerEvent: {}
+[6.171136] (-) TimerEvent: {}
+[6.271428] (-) TimerEvent: {}
+[6.371712] (-) TimerEvent: {}
+[6.472029] (-) TimerEvent: {}
+[6.572308] (-) TimerEvent: {}
+[6.672592] (-) TimerEvent: {}
+[6.772891] (-) TimerEvent: {}
+[6.873249] (-) TimerEvent: {}
+[6.973599] (-) TimerEvent: {}
+[7.073907] (-) TimerEvent: {}
+[7.174196] (-) TimerEvent: {}
+[7.274511] (-) TimerEvent: {}
+[7.374820] (-) TimerEvent: {}
+[7.475225] (-) TimerEvent: {}
+[7.575522] (-) TimerEvent: {}
+[7.675805] (-) TimerEvent: {}
+[7.776091] (-) TimerEvent: {}
+[7.876381] (-) TimerEvent: {}
+[7.976736] (-) TimerEvent: {}
+[8.077029] (-) TimerEvent: {}
+[8.177385] (-) TimerEvent: {}
+[8.278136] (-) TimerEvent: {}
+[8.378516] (-) TimerEvent: {}
+[8.479646] (-) TimerEvent: {}
+[8.580047] (-) TimerEvent: {}
+[8.681272] (-) TimerEvent: {}
+[8.782501] (-) TimerEvent: {}
+[8.883578] (-) TimerEvent: {}
+[8.983983] (-) TimerEvent: {}
+[9.084690] (-) TimerEvent: {}
+[9.185076] (-) TimerEvent: {}
+[9.286328] (-) TimerEvent: {}
+[9.386694] (-) TimerEvent: {}
+[9.487967] (-) TimerEvent: {}
+[9.588348] (-) TimerEvent: {}
+[9.689482] (-) TimerEvent: {}
+[9.789944] (-) TimerEvent: {}
+[9.891320] (-) TimerEvent: {}
+[9.991674] (-) TimerEvent: {}
+[10.092922] (-) TimerEvent: {}
+[10.193365] (-) TimerEvent: {}
+[10.294008] (-) TimerEvent: {}
+[10.394383] (-) TimerEvent: {}
+[10.495555] (-) TimerEvent: {}
+[10.595938] (-) TimerEvent: {}
+[10.697197] (-) TimerEvent: {}
+[10.798453] (-) TimerEvent: {}
+[10.899648] (-) TimerEvent: {}
+[11.000015] (-) TimerEvent: {}
+[11.100977] (-) TimerEvent: {}
+[11.201380] (-) TimerEvent: {}
+[11.302655] (-) TimerEvent: {}
+[11.403021] (-) TimerEvent: {}
+[11.503558] (-) TimerEvent: {}
+[11.603975] (-) TimerEvent: {}
+[11.705208] (-) TimerEvent: {}
+[11.805616] (-) TimerEvent: {}
+[11.906854] (-) TimerEvent: {}
+[12.007172] (-) TimerEvent: {}
+[12.107809] (-) TimerEvent: {}
+[12.144050] (melfa_rv2sdb_gazebo) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[12.208168] (-) TimerEvent: {}
+[12.252654] (melfa_rv2sdb_gazebo) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.12 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[12.308371] (-) TimerEvent: {}
+[12.354766] (melfa_rv2sdb_gazebo) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[12.355673] (melfa_rv2sdb_gazebo) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[12.356532] (melfa_rv2sdb_gazebo) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[12.359608] (melfa_rv2sdb_gazebo) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[12.361515] (melfa_rv2sdb_gazebo) StdoutLine: {'line': b'-- Configuring done\n'}
+[12.367723] (melfa_rv2sdb_gazebo) StdoutLine: {'line': b'-- Generating done\n'}
+[12.369349] (melfa_rv2sdb_gazebo) StdoutLine: {'line': b'-- Build files have been written to: /home/ivan/robot_ws/build/melfa_rv2sdb_gazebo\n'}
+[12.383207] (melfa_rv2sdb_gazebo) CommandEnded: {'returncode': 0}
+[12.383685] (melfa_rv2sdb_gazebo) JobProgress: {'identifier': 'melfa_rv2sdb_gazebo', 'progress': 'build'}
+[12.384770] (melfa_rv2sdb_gazebo) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/ivan/robot_ws/build/melfa_rv2sdb_gazebo', '--', '-j16', '-l16'], 'cwd': '/home/ivan/robot_ws/build/melfa_rv2sdb_gazebo', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('MESA_D3D12_DEFAULT_ADAPTER_NAME', 'NVIDIA'), ('USER', 'ivan'), ('GIT_ASKPASS', '/home/ivan/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/git/dist/askpass.sh'), ('__GLX_VENDOR_LIBRARY_NAME', 'nvidia'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'update-motd'), ('HOME', '/home/ivan'), ('OLDPWD', '/home/ivan/robot_ws'), ('TERM_PROGRAM_VERSION', '1.103.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-3c73fed9-c3c0-4d5d-b8b4-e67bf3c47792.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/ivan/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/ivan/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/node'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/home/ivan/.vscode-server/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/libs/debugpy'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/ivan/robot_ws/install:/home/ivan/px4_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ivan'), ('__VK_LAYER_NV_optimus', 'NVIDIA_only'), ('NAME', 'MSI'), ('WSL_INTEROP', '/run/WSL/444_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('LIBGL_ALWAYS_INDIRECT', '0'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/ivan/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/bin/remote-cli:/home/ivan/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files/Python312/Scripts/:/mnt/c/Program Files/Python312/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/Polyspace/R2021a/runtime/win64:/mnt/c/Program Files/Polyspace/R2021a/bin:/mnt/c/Program Files/Polyspace/R2021a/polyspace/bin:/mnt/c/Program Files/Microsoft SQL Server/Client SDK/ODBC/110/Tools/Binn/:/mnt/c/Program Files (x86)/Windows Kits/8.1/Windows Performance Toolkit/:/mnt/c/Program Files/Calibre2/:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/Arduino CLI/:/mnt/c/Strawberry/c/bin:/mnt/c/Strawberry/perl/site/bin:/mnt/c/Strawberry/perl/bin:/mnt/c/Program Files (x86)/GnuWin32/bin:/mnt/c/Program Files/Wolfram Research/WolframScript/:/mnt/c/Program Files/Microsoft SQL Server/150/Tools/Binn/:/mnt/c/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/:/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/:/mnt/c/Program Files/NVIDIA Corporation/Nsight Compute 2022.3.0/:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR:/mnt/c/Program Files/nodejs/:/mnt/c/php/:/mnt/c/ProgramData/ComposerSetup/bin:/mnt/c/BioTime/zkeco_dlls:/mnt/c/BioTime/pgsql/bin:/mnt/c/BioTime/tools/wkhtmltox/bin:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/BioTime/Python27:/mnt/c/BioTime/Python27/Scripts:/mnt/c/BioTime/Python27/Library/bin:/mnt/c/msys64/ucrt64/bin:/mnt/c/Program Files/PowerShell/7/:/mnt/c/Program Files/dotnet/:/mnt/c/Users/1v4nj/scoop/shims:/mnt/c/Users/1v4nj/AppData/Local/Programs/Python/Python312/Scripts/:/mnt/c/Users/1v4nj/AppData/Local/Programs/Python/Python312/:/mnt/c/Users/1v4nj/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/1v4nj/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/1v4nj/AppData/Local/Programs/MiKTeX/miktex/bin/x64/:/mnt/c/Users/1v4nj/AppData/Roaming/Programs/Zero Install:/mnt/c/Users/1v4nj/.dotnet/tools:/mnt/c/Users/1v4nj/AppData/Local/Programs/Ollama:/mnt/c/Users/1v4nj/AppData/Local/Pandoc/:/mnt/c/Users/1v4nj/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/1v4nj/AppData/Roaming/npm:/mnt/c/Users/1v4nj/AppData/Roaming/Composer/vendor/bin:/mnt/c/Users/1v4nj/AppData/Local/GitHubDesktop/bin:/mnt/c/Users/1v4nj/AppData/Roaming/Python/Python312/Scripts:/snap/bin:/home/ivan/.vscode-server/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/scripts/noConfigScripts:/home/ivan/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/ivan/.vscode-server/extensions/ms-python.debugpy-2025.10.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-5bf743ac6c6acd36.txt'), ('LANG', 'es_MX.UTF-8'), ('__NV_PRIME_RENDER_OFFLOAD', '1'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-ec29a754f6.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/ivan/robot_ws/install/melfa_rv2sdb_description:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GALLIUM_DRIVER', 'd3d12'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('GIT_PAGER', 'cat'), ('PWD', '/home/ivan/robot_ws/build/melfa_rv2sdb_gazebo'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/ivan/robot_ws/install/melfa_rv2sdb_description:/opt/ros/humble'), ('WSLENV', 'VSCODE_WSL_EXT_LOCATION/up')]), 'shell': False}
+[12.408588] (-) TimerEvent: {}
+[12.413340] (melfa_rv2sdb_gazebo) CommandEnded: {'returncode': 0}
+[12.414514] (melfa_rv2sdb_gazebo) JobProgress: {'identifier': 'melfa_rv2sdb_gazebo', 'progress': 'install'}
+[12.419923] (melfa_rv2sdb_gazebo) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/ivan/robot_ws/build/melfa_rv2sdb_gazebo'], 'cwd': '/home/ivan/robot_ws/build/melfa_rv2sdb_gazebo', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('MESA_D3D12_DEFAULT_ADAPTER_NAME', 'NVIDIA'), ('USER', 'ivan'), ('GIT_ASKPASS', '/home/ivan/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/git/dist/askpass.sh'), ('__GLX_VENDOR_LIBRARY_NAME', 'nvidia'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'update-motd'), ('HOME', '/home/ivan'), ('OLDPWD', '/home/ivan/robot_ws'), ('TERM_PROGRAM_VERSION', '1.103.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-3c73fed9-c3c0-4d5d-b8b4-e67bf3c47792.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/ivan/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/ivan/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/node'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/home/ivan/.vscode-server/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/libs/debugpy'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/ivan/robot_ws/install:/home/ivan/px4_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ivan'), ('__VK_LAYER_NV_optimus', 'NVIDIA_only'), ('NAME', 'MSI'), ('WSL_INTEROP', '/run/WSL/444_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('LIBGL_ALWAYS_INDIRECT', '0'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/ivan/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/bin/remote-cli:/home/ivan/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files/Python312/Scripts/:/mnt/c/Program Files/Python312/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/Polyspace/R2021a/runtime/win64:/mnt/c/Program Files/Polyspace/R2021a/bin:/mnt/c/Program Files/Polyspace/R2021a/polyspace/bin:/mnt/c/Program Files/Microsoft SQL Server/Client SDK/ODBC/110/Tools/Binn/:/mnt/c/Program Files (x86)/Windows Kits/8.1/Windows Performance Toolkit/:/mnt/c/Program Files/Calibre2/:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/Arduino CLI/:/mnt/c/Strawberry/c/bin:/mnt/c/Strawberry/perl/site/bin:/mnt/c/Strawberry/perl/bin:/mnt/c/Program Files (x86)/GnuWin32/bin:/mnt/c/Program Files/Wolfram Research/WolframScript/:/mnt/c/Program Files/Microsoft SQL Server/150/Tools/Binn/:/mnt/c/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/:/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/:/mnt/c/Program Files/NVIDIA Corporation/Nsight Compute 2022.3.0/:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR:/mnt/c/Program Files/nodejs/:/mnt/c/php/:/mnt/c/ProgramData/ComposerSetup/bin:/mnt/c/BioTime/zkeco_dlls:/mnt/c/BioTime/pgsql/bin:/mnt/c/BioTime/tools/wkhtmltox/bin:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/BioTime/Python27:/mnt/c/BioTime/Python27/Scripts:/mnt/c/BioTime/Python27/Library/bin:/mnt/c/msys64/ucrt64/bin:/mnt/c/Program Files/PowerShell/7/:/mnt/c/Program Files/dotnet/:/mnt/c/Users/1v4nj/scoop/shims:/mnt/c/Users/1v4nj/AppData/Local/Programs/Python/Python312/Scripts/:/mnt/c/Users/1v4nj/AppData/Local/Programs/Python/Python312/:/mnt/c/Users/1v4nj/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/1v4nj/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/1v4nj/AppData/Local/Programs/MiKTeX/miktex/bin/x64/:/mnt/c/Users/1v4nj/AppData/Roaming/Programs/Zero Install:/mnt/c/Users/1v4nj/.dotnet/tools:/mnt/c/Users/1v4nj/AppData/Local/Programs/Ollama:/mnt/c/Users/1v4nj/AppData/Local/Pandoc/:/mnt/c/Users/1v4nj/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/1v4nj/AppData/Roaming/npm:/mnt/c/Users/1v4nj/AppData/Roaming/Composer/vendor/bin:/mnt/c/Users/1v4nj/AppData/Local/GitHubDesktop/bin:/mnt/c/Users/1v4nj/AppData/Roaming/Python/Python312/Scripts:/snap/bin:/home/ivan/.vscode-server/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/scripts/noConfigScripts:/home/ivan/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/ivan/.vscode-server/extensions/ms-python.debugpy-2025.10.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-5bf743ac6c6acd36.txt'), ('LANG', 'es_MX.UTF-8'), ('__NV_PRIME_RENDER_OFFLOAD', '1'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-ec29a754f6.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/ivan/robot_ws/install/melfa_rv2sdb_description:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GALLIUM_DRIVER', 'd3d12'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('GIT_PAGER', 'cat'), ('PWD', '/home/ivan/robot_ws/build/melfa_rv2sdb_gazebo'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/ivan/robot_ws/install/melfa_rv2sdb_description:/opt/ros/humble'), ('WSLENV', 'VSCODE_WSL_EXT_LOCATION/up')]), 'shell': False}
+[12.425386] (melfa_rv2sdb_gazebo) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[12.425824] (melfa_rv2sdb_gazebo) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[12.426466] (melfa_rv2sdb_gazebo) StdoutLine: {'line': b'-- Symlinking: /home/ivan/robot_ws/install/melfa_rv2sdb_gazebo/share/melfa_rv2sdb_gazebo/worlds/melfa_world.sdf\n'}
+[12.433056] (melfa_rv2sdb_gazebo) StdoutLine: {'line': b'-- Symlinking: /home/ivan/robot_ws/install/melfa_rv2sdb_gazebo/share/melfa_rv2sdb_gazebo/launch/gazebo.launch.py\n'}
+[12.438741] (melfa_rv2sdb_gazebo) StdoutLine: {'line': b'-- Symlinking: /home/ivan/robot_ws/install/melfa_rv2sdb_gazebo/share/melfa_rv2sdb_gazebo/launch/gz_sim.launch.py\n'}
+[12.444991] (melfa_rv2sdb_gazebo) StdoutLine: {'line': b'-- Symlinking: /home/ivan/robot_ws/install/melfa_rv2sdb_gazebo/share/ament_index/resource_index/package_run_dependencies/melfa_rv2sdb_gazebo\n'}
+[12.452658] (melfa_rv2sdb_gazebo) StdoutLine: {'line': b'-- Symlinking: /home/ivan/robot_ws/install/melfa_rv2sdb_gazebo/share/ament_index/resource_index/parent_prefix_path/melfa_rv2sdb_gazebo\n'}
+[12.459320] (melfa_rv2sdb_gazebo) StdoutLine: {'line': b'-- Symlinking: /home/ivan/robot_ws/install/melfa_rv2sdb_gazebo/share/melfa_rv2sdb_gazebo/environment/ament_prefix_path.sh\n'}
+[12.465299] (melfa_rv2sdb_gazebo) StdoutLine: {'line': b'-- Symlinking: /home/ivan/robot_ws/install/melfa_rv2sdb_gazebo/share/melfa_rv2sdb_gazebo/environment/ament_prefix_path.dsv\n'}
+[12.471402] (melfa_rv2sdb_gazebo) StdoutLine: {'line': b'-- Symlinking: /home/ivan/robot_ws/install/melfa_rv2sdb_gazebo/share/melfa_rv2sdb_gazebo/environment/path.sh\n'}
+[12.478629] (melfa_rv2sdb_gazebo) StdoutLine: {'line': b'-- Symlinking: /home/ivan/robot_ws/install/melfa_rv2sdb_gazebo/share/melfa_rv2sdb_gazebo/environment/path.dsv\n'}
+[12.484749] (melfa_rv2sdb_gazebo) StdoutLine: {'line': b'-- Symlinking: /home/ivan/robot_ws/install/melfa_rv2sdb_gazebo/share/melfa_rv2sdb_gazebo/local_setup.bash\n'}
+[12.491033] (melfa_rv2sdb_gazebo) StdoutLine: {'line': b'-- Symlinking: /home/ivan/robot_ws/install/melfa_rv2sdb_gazebo/share/melfa_rv2sdb_gazebo/local_setup.sh\n'}
+[12.496763] (melfa_rv2sdb_gazebo) StdoutLine: {'line': b'-- Symlinking: /home/ivan/robot_ws/install/melfa_rv2sdb_gazebo/share/melfa_rv2sdb_gazebo/local_setup.zsh\n'}
+[12.502586] (melfa_rv2sdb_gazebo) StdoutLine: {'line': b'-- Symlinking: /home/ivan/robot_ws/install/melfa_rv2sdb_gazebo/share/melfa_rv2sdb_gazebo/local_setup.dsv\n'}
+[12.507968] (melfa_rv2sdb_gazebo) StdoutLine: {'line': b'-- Symlinking: /home/ivan/robot_ws/install/melfa_rv2sdb_gazebo/share/melfa_rv2sdb_gazebo/package.dsv\n'}
+[12.508715] (-) TimerEvent: {}
+[12.513254] (melfa_rv2sdb_gazebo) StdoutLine: {'line': b'-- Symlinking: /home/ivan/robot_ws/install/melfa_rv2sdb_gazebo/share/ament_index/resource_index/packages/melfa_rv2sdb_gazebo\n'}
+[12.518857] (melfa_rv2sdb_gazebo) StdoutLine: {'line': b'-- Symlinking: /home/ivan/robot_ws/install/melfa_rv2sdb_gazebo/share/melfa_rv2sdb_gazebo/cmake/melfa_rv2sdb_gazeboConfig.cmake\n'}
+[12.524272] (melfa_rv2sdb_gazebo) StdoutLine: {'line': b'-- Symlinking: /home/ivan/robot_ws/install/melfa_rv2sdb_gazebo/share/melfa_rv2sdb_gazebo/cmake/melfa_rv2sdb_gazeboConfig-version.cmake\n'}
+[12.530198] (melfa_rv2sdb_gazebo) StdoutLine: {'line': b'-- Symlinking: /home/ivan/robot_ws/install/melfa_rv2sdb_gazebo/share/melfa_rv2sdb_gazebo/package.xml\n'}
+[12.537317] (melfa_rv2sdb_gazebo) CommandEnded: {'returncode': 0}
+[12.588282] (melfa_rv2sdb_gazebo) JobEnded: {'identifier': 'melfa_rv2sdb_gazebo', 'rc': 0}
+[12.588982] (-) EventReactorShutdown: {}

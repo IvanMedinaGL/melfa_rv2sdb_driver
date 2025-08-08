@@ -1,0 +1,25 @@
+[0.010s] Invoking command in '/home/ivan/robot_ws/build/melfa_rv2sdb_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ivan/robot_ws/src/melfa_rv2sdb_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ivan/robot_ws/install/melfa_rv2sdb_description
+[0.021s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.153s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.164s] -- Found urdf: 2.6.1 (/opt/ros/humble/share/urdf/cmake)
+[17.751s] -- Found xacro: 2.0.13 (/opt/ros/humble/share/xacro/cmake)
+[32.716s] [31mCMake Error at CMakeLists.txt:12 (find_package):
+[32.716s]   By not providing "Findgazebo_plugins.cmake" in CMAKE_MODULE_PATH this
+[32.716s]   project has asked CMake to find a package configuration file provided by
+[32.716s]   "gazebo_plugins", but CMake did not find one.
+[32.716s] 
+[32.716s]   Could not find a package configuration file provided by "gazebo_plugins"
+[32.716s]   with any of the following names:
+[32.716s] 
+[32.716s]     gazebo_pluginsConfig.cmake
+[32.717s]     gazebo_plugins-config.cmake
+[32.717s] 
+[32.717s]   Add the installation prefix of "gazebo_plugins" to CMAKE_PREFIX_PATH or set
+[32.717s]   "gazebo_plugins_DIR" to a directory containing one of the above files.  If
+[32.717s]   "gazebo_plugins" provides a separate development package or SDK, be sure it
+[32.717s]   has been installed.
+[32.717s] 
+[32.717s] [0m
+[32.717s] -- Configuring incomplete, errors occurred!
+[32.717s] See also "/home/ivan/robot_ws/build/melfa_rv2sdb_description/CMakeFiles/CMakeOutput.log".
+[32.723s] Invoked command in '/home/ivan/robot_ws/build/melfa_rv2sdb_description' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ivan/robot_ws/src/melfa_rv2sdb_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ivan/robot_ws/install/melfa_rv2sdb_description

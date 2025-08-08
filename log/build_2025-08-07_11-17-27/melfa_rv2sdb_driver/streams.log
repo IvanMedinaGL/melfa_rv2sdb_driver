@@ -1,0 +1,10 @@
+[0.685s] Invoking command in '/home/ivan/robot_ws/build/melfa_rv2sdb_driver': PYTHONPATH=/home/ivan/robot_ws/build/melfa_rv2sdb_driver/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ivan/robot_ws/install/melfa_rv2sdb_driver/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ivan/robot_ws/build/melfa_rv2sdb_driver/build --no-deps symlink_data
+[0.861s] /home/ivan/.local/lib/python3.10/site-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'test_suite'
+[0.861s]   warnings.warn(msg)
+[0.904s] usage: setup.py [global_opts] cmd1 [cmd1_opts] [cmd2 [cmd2_opts] ...]
+[0.905s]    or: setup.py --help [cmd1 cmd2 ...]
+[0.905s]    or: setup.py --help-commands
+[0.905s]    or: setup.py cmd --help
+[0.905s] 
+[0.905s] error: option --editable not recognized
+[0.926s] Invoked command in '/home/ivan/robot_ws/build/melfa_rv2sdb_driver' returned '1': PYTHONPATH=/home/ivan/robot_ws/build/melfa_rv2sdb_driver/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ivan/robot_ws/install/melfa_rv2sdb_driver/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ivan/robot_ws/build/melfa_rv2sdb_driver/build --no-deps symlink_data

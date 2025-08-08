@@ -1,0 +1,23 @@
+[0.018s] Invoking command in '/home/ivan/robot_ws/build/melfa_rv2sdb_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ivan/robot_ws/src/melfa_rv2sdb_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ivan/robot_ws/install/melfa_rv2sdb_description
+[0.217s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.218s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.221s] -- Found urdf: 2.6.1 (/opt/ros/humble/share/urdf/cmake)
+[24.416s] [31mCMake Error at CMakeLists.txt:11 (find_package):
+[24.416s]   By not providing "Findxacro.cmake" in CMAKE_MODULE_PATH this project has
+[24.416s]   asked CMake to find a package configuration file provided by "xacro", but
+[24.416s]   CMake did not find one.
+[24.416s] 
+[24.416s]   Could not find a package configuration file provided by "xacro" with any of
+[24.416s]   the following names:
+[24.416s] 
+[24.416s]     xacroConfig.cmake
+[24.417s]     xacro-config.cmake
+[24.417s] 
+[24.417s]   Add the installation prefix of "xacro" to CMAKE_PREFIX_PATH or set
+[24.417s]   "xacro_DIR" to a directory containing one of the above files.  If "xacro"
+[24.417s]   provides a separate development package or SDK, be sure it has been
+[24.417s]   installed.
+[24.418s] 
+[24.418s] [0m
+[24.418s] -- Configuring incomplete, errors occurred!
+[24.418s] See also "/home/ivan/robot_ws/build/melfa_rv2sdb_description/CMakeFiles/CMakeOutput.log".

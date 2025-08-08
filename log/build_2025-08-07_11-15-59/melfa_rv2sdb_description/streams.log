@@ -1,0 +1,36 @@
+[0.035s] Invoking command in '/home/ivan/robot_ws/build/melfa_rv2sdb_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ivan/robot_ws/src/melfa_rv2sdb_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ivan/robot_ws/install/melfa_rv2sdb_description
+[0.654s] -- The C compiler identification is GNU 11.4.0
+[3.445s] -- The CXX compiler identification is GNU 11.4.0
+[5.812s] -- Detecting C compiler ABI info
+[6.412s] -- Detecting C compiler ABI info - done
+[6.419s] -- Check for working C compiler: /usr/bin/cc - skipped
+[6.423s] -- Detecting C compile features
+[6.427s] -- Detecting C compile features - done
+[6.438s] -- Detecting CXX compiler ABI info
+[6.977s] -- Detecting CXX compiler ABI info - done
+[6.984s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[6.985s] -- Detecting CXX compile features
+[6.985s] -- Detecting CXX compile features - done
+[7.022s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[7.389s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[7.519s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[7.709s] -- Found urdf: 2.6.1 (/opt/ros/humble/share/urdf/cmake)
+[37.385s] [31mCMake Error at CMakeLists.txt:11 (find_package):
+[37.386s]   By not providing "Findxacro.cmake" in CMAKE_MODULE_PATH this project has
+[37.386s]   asked CMake to find a package configuration file provided by "xacro", but
+[37.387s]   CMake did not find one.
+[37.387s] 
+[37.387s]   Could not find a package configuration file provided by "xacro" with any of
+[37.387s]   the following names:
+[37.388s] 
+[37.388s]     xacroConfig.cmake
+[37.389s]     xacro-config.cmake
+[37.390s] 
+[37.390s]   Add the installation prefix of "xacro" to CMAKE_PREFIX_PATH or set
+[37.390s]   "xacro_DIR" to a directory containing one of the above files.  If "xacro"
+[37.391s]   provides a separate development package or SDK, be sure it has been
+[37.391s]   installed.
+[37.391s] 
+[37.391s] [0m
+[37.392s] -- Configuring incomplete, errors occurred!
+[37.392s] See also "/home/ivan/robot_ws/build/melfa_rv2sdb_description/CMakeFiles/CMakeOutput.log".

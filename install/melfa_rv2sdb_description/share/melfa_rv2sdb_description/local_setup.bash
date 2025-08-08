@@ -1,0 +1,1 @@
+/home/ivan/robot_ws/build/melfa_rv2sdb_description/ament_cmake_environment_hooks/local_setup.bash

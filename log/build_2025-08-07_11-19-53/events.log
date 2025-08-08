@@ -1,0 +1,350 @@
+[0.000000] (-) TimerEvent: {}
+[0.000631] (-) JobUnselected: {'identifier': 'melfa_rv2sdb_driver'}
+[0.000842] (melfa_rv2sdb_description) JobQueued: {'identifier': 'melfa_rv2sdb_description', 'dependencies': OrderedDict()}
+[0.001234] (melfa_rv2sdb_gazebo) JobQueued: {'identifier': 'melfa_rv2sdb_gazebo', 'dependencies': OrderedDict()}
+[0.001292] (melfa_rv2sdb_description) JobStarted: {'identifier': 'melfa_rv2sdb_description'}
+[0.005226] (melfa_rv2sdb_gazebo) JobStarted: {'identifier': 'melfa_rv2sdb_gazebo'}
+[0.009360] (melfa_rv2sdb_description) JobProgress: {'identifier': 'melfa_rv2sdb_description', 'progress': 'cmake'}
+[0.010567] (melfa_rv2sdb_description) Command: {'cmd': ['/usr/bin/cmake', '/home/ivan/robot_ws/src/melfa_rv2sdb_description', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/ivan/robot_ws/install/melfa_rv2sdb_description'], 'cwd': '/home/ivan/robot_ws/build/melfa_rv2sdb_description', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('MESA_D3D12_DEFAULT_ADAPTER_NAME', 'NVIDIA'), ('USER', 'ivan'), ('GIT_ASKPASS', '/home/ivan/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/git/dist/askpass.sh'), ('__GLX_VENDOR_LIBRARY_NAME', 'nvidia'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/ivan'), ('OLDPWD', '/home/ivan/robot_ws'), ('TERM_PROGRAM_VERSION', '1.103.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-c13ca4ac-28a2-40ea-8d4a-225f43138691.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/ivan/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/ivan/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/node'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/home/ivan/.vscode-server/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/libs/debugpy'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/ivan/px4_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ivan'), ('__VK_LAYER_NV_optimus', 'NVIDIA_only'), ('NAME', 'MSI'), ('WSL_INTEROP', '/run/WSL/345_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('LIBGL_ALWAYS_INDIRECT', '0'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/ivan/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/bin/remote-cli:/home/ivan/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files/Python312/Scripts/:/mnt/c/Program Files/Python312/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/Polyspace/R2021a/runtime/win64:/mnt/c/Program Files/Polyspace/R2021a/bin:/mnt/c/Program Files/Polyspace/R2021a/polyspace/bin:/mnt/c/Program Files/Microsoft SQL Server/Client SDK/ODBC/110/Tools/Binn/:/mnt/c/Program Files (x86)/Windows Kits/8.1/Windows Performance Toolkit/:/mnt/c/Program Files/Calibre2/:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/Arduino CLI/:/mnt/c/Strawberry/c/bin:/mnt/c/Strawberry/perl/site/bin:/mnt/c/Strawberry/perl/bin:/mnt/c/Program Files (x86)/GnuWin32/bin:/mnt/c/Program Files/Wolfram Research/WolframScript/:/mnt/c/Program Files/Microsoft SQL Server/150/Tools/Binn/:/mnt/c/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/:/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/:/mnt/c/Program Files/NVIDIA Corporation/Nsight Compute 2022.3.0/:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR:/mnt/c/Program Files/nodejs/:/mnt/c/php/:/mnt/c/ProgramData/ComposerSetup/bin:/mnt/c/BioTime/zkeco_dlls:/mnt/c/BioTime/pgsql/bin:/mnt/c/BioTime/tools/wkhtmltox/bin:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/BioTime/Python27:/mnt/c/BioTime/Python27/Scripts:/mnt/c/BioTime/Python27/Library/bin:/mnt/c/msys64/ucrt64/bin:/mnt/c/Program Files/PowerShell/7/:/mnt/c/Program Files/dotnet/:/mnt/c/Users/1v4nj/scoop/shims:/mnt/c/Users/1v4nj/AppData/Local/Programs/Python/Python312/Scripts/:/mnt/c/Users/1v4nj/AppData/Local/Programs/Python/Python312/:/mnt/c/Users/1v4nj/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/1v4nj/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/1v4nj/AppData/Local/Programs/MiKTeX/miktex/bin/x64/:/mnt/c/Users/1v4nj/AppData/Roaming/Programs/Zero Install:/mnt/c/Users/1v4nj/.dotnet/tools:/mnt/c/Users/1v4nj/AppData/Local/Programs/Ollama:/mnt/c/Users/1v4nj/AppData/Local/Pandoc/:/mnt/c/Users/1v4nj/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/1v4nj/AppData/Roaming/npm:/mnt/c/Users/1v4nj/AppData/Roaming/Composer/vendor/bin:/mnt/c/Users/1v4nj/AppData/Local/GitHubDesktop/bin:/mnt/c/Users/1v4nj/AppData/Roaming/Python/Python312/Scripts:/snap/bin:/home/ivan/.vscode-server/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/scripts/noConfigScripts:/home/ivan/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/ivan/.vscode-server/extensions/ms-python.debugpy-2025.10.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-5bf743ac6c6acd36.txt'), ('LANG', 'es_MX.UTF-8'), ('__NV_PRIME_RENDER_OFFLOAD', '1'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-ec29a754f6.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GALLIUM_DRIVER', 'd3d12'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('GIT_PAGER', 'cat'), ('PWD', '/home/ivan/robot_ws/build/melfa_rv2sdb_description'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('WSLENV', 'VSCODE_WSL_EXT_LOCATION/up:VSCODE_SERVER_TAR/up'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.024690] (melfa_rv2sdb_gazebo) JobProgress: {'identifier': 'melfa_rv2sdb_gazebo', 'progress': 'cmake'}
+[0.026121] (melfa_rv2sdb_gazebo) Command: {'cmd': ['/usr/bin/cmake', '/home/ivan/robot_ws/src/melfa_rv2sdb_gazebo', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/ivan/robot_ws/install/melfa_rv2sdb_gazebo'], 'cwd': '/home/ivan/robot_ws/build/melfa_rv2sdb_gazebo', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('MESA_D3D12_DEFAULT_ADAPTER_NAME', 'NVIDIA'), ('USER', 'ivan'), ('GIT_ASKPASS', '/home/ivan/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/git/dist/askpass.sh'), ('__GLX_VENDOR_LIBRARY_NAME', 'nvidia'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/ivan'), ('OLDPWD', '/home/ivan/robot_ws'), ('TERM_PROGRAM_VERSION', '1.103.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-c13ca4ac-28a2-40ea-8d4a-225f43138691.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/ivan/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/ivan/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/node'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/home/ivan/.vscode-server/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/libs/debugpy'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/ivan/px4_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ivan'), ('__VK_LAYER_NV_optimus', 'NVIDIA_only'), ('NAME', 'MSI'), ('WSL_INTEROP', '/run/WSL/345_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('LIBGL_ALWAYS_INDIRECT', '0'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/ivan/.vscode-server/bin/e3550cfac4b63ca4eafca7b601f0d2885817fd1f/bin/remote-cli:/home/ivan/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files/Python312/Scripts/:/mnt/c/Program Files/Python312/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/Polyspace/R2021a/runtime/win64:/mnt/c/Program Files/Polyspace/R2021a/bin:/mnt/c/Program Files/Polyspace/R2021a/polyspace/bin:/mnt/c/Program Files/Microsoft SQL Server/Client SDK/ODBC/110/Tools/Binn/:/mnt/c/Program Files (x86)/Windows Kits/8.1/Windows Performance Toolkit/:/mnt/c/Program Files/Calibre2/:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/Arduino CLI/:/mnt/c/Strawberry/c/bin:/mnt/c/Strawberry/perl/site/bin:/mnt/c/Strawberry/perl/bin:/mnt/c/Program Files (x86)/GnuWin32/bin:/mnt/c/Program Files/Wolfram Research/WolframScript/:/mnt/c/Program Files/Microsoft SQL Server/150/Tools/Binn/:/mnt/c/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/:/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/:/mnt/c/Program Files/NVIDIA Corporation/Nsight Compute 2022.3.0/:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR:/mnt/c/Program Files/nodejs/:/mnt/c/php/:/mnt/c/ProgramData/ComposerSetup/bin:/mnt/c/BioTime/zkeco_dlls:/mnt/c/BioTime/pgsql/bin:/mnt/c/BioTime/tools/wkhtmltox/bin:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/BioTime/Python27:/mnt/c/BioTime/Python27/Scripts:/mnt/c/BioTime/Python27/Library/bin:/mnt/c/msys64/ucrt64/bin:/mnt/c/Program Files/PowerShell/7/:/mnt/c/Program Files/dotnet/:/mnt/c/Users/1v4nj/scoop/shims:/mnt/c/Users/1v4nj/AppData/Local/Programs/Python/Python312/Scripts/:/mnt/c/Users/1v4nj/AppData/Local/Programs/Python/Python312/:/mnt/c/Users/1v4nj/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/1v4nj/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/1v4nj/AppData/Local/Programs/MiKTeX/miktex/bin/x64/:/mnt/c/Users/1v4nj/AppData/Roaming/Programs/Zero Install:/mnt/c/Users/1v4nj/.dotnet/tools:/mnt/c/Users/1v4nj/AppData/Local/Programs/Ollama:/mnt/c/Users/1v4nj/AppData/Local/Pandoc/:/mnt/c/Users/1v4nj/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/1v4nj/AppData/Roaming/npm:/mnt/c/Users/1v4nj/AppData/Roaming/Composer/vendor/bin:/mnt/c/Users/1v4nj/AppData/Local/GitHubDesktop/bin:/mnt/c/Users/1v4nj/AppData/Roaming/Python/Python312/Scripts:/snap/bin:/home/ivan/.vscode-server/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/scripts/noConfigScripts:/home/ivan/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/ivan/.vscode-server/extensions/ms-python.debugpy-2025.10.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-5bf743ac6c6acd36.txt'), ('LANG', 'es_MX.UTF-8'), ('__NV_PRIME_RENDER_OFFLOAD', '1'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-ec29a754f6.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GALLIUM_DRIVER', 'd3d12'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('GIT_PAGER', 'cat'), ('PWD', '/home/ivan/robot_ws/build/melfa_rv2sdb_gazebo'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('WSLENV', 'VSCODE_WSL_EXT_LOCATION/up:VSCODE_SERVER_TAR/up'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.039271] (melfa_rv2sdb_description) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.045025] (melfa_rv2sdb_gazebo) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.100098] (-) TimerEvent: {}
+[0.158781] (melfa_rv2sdb_description) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.160495] (melfa_rv2sdb_gazebo) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.165210] (melfa_rv2sdb_description) StdoutLine: {'line': b'-- Found urdf: 2.6.1 (/opt/ros/humble/share/urdf/cmake)\n'}
+[0.201532] (-) TimerEvent: {}
+[0.302204] (-) TimerEvent: {}
+[0.403915] (-) TimerEvent: {}
+[0.504536] (-) TimerEvent: {}
+[0.607576] (-) TimerEvent: {}
+[0.708410] (-) TimerEvent: {}
+[0.810534] (-) TimerEvent: {}
+[0.914182] (-) TimerEvent: {}
+[1.014668] (-) TimerEvent: {}
+[1.115155] (-) TimerEvent: {}
+[1.216724] (-) TimerEvent: {}
+[1.317558] (-) TimerEvent: {}
+[1.418051] (-) TimerEvent: {}
+[1.519409] (-) TimerEvent: {}
+[1.621846] (-) TimerEvent: {}
+[1.723499] (-) TimerEvent: {}
+[1.825782] (-) TimerEvent: {}
+[1.926784] (-) TimerEvent: {}
+[2.027799] (-) TimerEvent: {}
+[2.129530] (-) TimerEvent: {}
+[2.231169] (-) TimerEvent: {}
+[2.332138] (-) TimerEvent: {}
+[2.433772] (-) TimerEvent: {}
+[2.534947] (-) TimerEvent: {}
+[2.636867] (-) TimerEvent: {}
+[2.738448] (-) TimerEvent: {}
+[2.840218] (-) TimerEvent: {}
+[2.941507] (-) TimerEvent: {}
+[3.044497] (-) TimerEvent: {}
+[3.146655] (-) TimerEvent: {}
+[3.249391] (-) TimerEvent: {}
+[3.352290] (-) TimerEvent: {}
+[3.455373] (-) TimerEvent: {}
+[3.557752] (-) TimerEvent: {}
+[3.660338] (-) TimerEvent: {}
+[3.762590] (-) TimerEvent: {}
+[3.864677] (-) TimerEvent: {}
+[3.966814] (-) TimerEvent: {}
+[4.069035] (-) TimerEvent: {}
+[4.171608] (-) TimerEvent: {}
+[4.274533] (-) TimerEvent: {}
+[4.376624] (-) TimerEvent: {}
+[4.478841] (-) TimerEvent: {}
+[4.581388] (-) TimerEvent: {}
+[4.684070] (-) TimerEvent: {}
+[4.784959] (-) TimerEvent: {}
+[4.887476] (-) TimerEvent: {}
+[4.989531] (-) TimerEvent: {}
+[5.092519] (-) TimerEvent: {}
+[5.195286] (-) TimerEvent: {}
+[5.297016] (-) TimerEvent: {}
+[5.399046] (-) TimerEvent: {}
+[5.501405] (-) TimerEvent: {}
+[5.603631] (-) TimerEvent: {}
+[5.705028] (-) TimerEvent: {}
+[5.806263] (-) TimerEvent: {}
+[5.908236] (-) TimerEvent: {}
+[6.009758] (-) TimerEvent: {}
+[6.111955] (-) TimerEvent: {}
+[6.214186] (-) TimerEvent: {}
+[6.315985] (-) TimerEvent: {}
+[6.418092] (-) TimerEvent: {}
+[6.520247] (-) TimerEvent: {}
+[6.622264] (-) TimerEvent: {}
+[6.724440] (-) TimerEvent: {}
+[6.826680] (-) TimerEvent: {}
+[6.929866] (-) TimerEvent: {}
+[7.031761] (-) TimerEvent: {}
+[7.134312] (-) TimerEvent: {}
+[7.236726] (-) TimerEvent: {}
+[7.339115] (-) TimerEvent: {}
+[7.441246] (-) TimerEvent: {}
+[7.542210] (-) TimerEvent: {}
+[7.644566] (-) TimerEvent: {}
+[7.747128] (-) TimerEvent: {}
+[7.849767] (-) TimerEvent: {}
+[7.952817] (-) TimerEvent: {}
+[8.056087] (-) TimerEvent: {}
+[8.159034] (-) TimerEvent: {}
+[8.260515] (-) TimerEvent: {}
+[8.362224] (-) TimerEvent: {}
+[8.464976] (-) TimerEvent: {}
+[8.566169] (-) TimerEvent: {}
+[8.666876] (-) TimerEvent: {}
+[8.770224] (-) TimerEvent: {}
+[8.871141] (-) TimerEvent: {}
+[8.974402] (-) TimerEvent: {}
+[9.078073] (-) TimerEvent: {}
+[9.181836] (-) TimerEvent: {}
+[9.283166] (-) TimerEvent: {}
+[9.385122] (-) TimerEvent: {}
+[9.486644] (-) TimerEvent: {}
+[9.588994] (-) TimerEvent: {}
+[9.690144] (-) TimerEvent: {}
+[9.791529] (-) TimerEvent: {}
+[9.895067] (-) TimerEvent: {}
+[9.996906] (-) TimerEvent: {}
+[10.097728] (-) TimerEvent: {}
+[10.200185] (-) TimerEvent: {}
+[10.302026] (-) TimerEvent: {}
+[10.376137] (melfa_rv2sdb_gazebo) StderrLine: {'line': b'\x1b[31mCMake Error at CMakeLists.txt:10 (find_package):\n'}
+[10.377399] (melfa_rv2sdb_gazebo) StderrLine: {'line': b'  By not providing "Findgazebo_ros.cmake" in CMAKE_MODULE_PATH this project\n'}
+[10.377908] (melfa_rv2sdb_gazebo) StderrLine: {'line': b'  has asked CMake to find a package configuration file provided by\n'}
+[10.378120] (melfa_rv2sdb_gazebo) StderrLine: {'line': b'  "gazebo_ros", but CMake did not find one.\n'}
+[10.378260] (melfa_rv2sdb_gazebo) StderrLine: {'line': b'\n'}
+[10.378398] (melfa_rv2sdb_gazebo) StderrLine: {'line': b'  Could not find a package configuration file provided by "gazebo_ros" with\n'}
+[10.378538] (melfa_rv2sdb_gazebo) StderrLine: {'line': b'  any of the following names:\n'}
+[10.378665] (melfa_rv2sdb_gazebo) StderrLine: {'line': b'\n'}
+[10.378793] (melfa_rv2sdb_gazebo) StderrLine: {'line': b'    gazebo_rosConfig.cmake\n'}
+[10.378922] (melfa_rv2sdb_gazebo) StderrLine: {'line': b'    gazebo_ros-config.cmake\n'}
+[10.379138] (melfa_rv2sdb_gazebo) StderrLine: {'line': b'\n'}
+[10.379358] (melfa_rv2sdb_gazebo) StderrLine: {'line': b'  Add the installation prefix of "gazebo_ros" to CMAKE_PREFIX_PATH or set\n'}
+[10.379611] (melfa_rv2sdb_gazebo) StderrLine: {'line': b'  "gazebo_ros_DIR" to a directory containing one of the above files.  If\n'}
+[10.379984] (melfa_rv2sdb_gazebo) StderrLine: {'line': b'  "gazebo_ros" provides a separate development package or SDK, be sure it has\n'}
+[10.380257] (melfa_rv2sdb_gazebo) StderrLine: {'line': b'  been installed.\n'}
+[10.380658] (melfa_rv2sdb_gazebo) StderrLine: {'line': b'\n'}
+[10.381003] (melfa_rv2sdb_gazebo) StderrLine: {'line': b'\x1b[0m\n'}
+[10.381248] (melfa_rv2sdb_gazebo) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[10.381645] (melfa_rv2sdb_gazebo) StdoutLine: {'line': b'See also "/home/ivan/robot_ws/build/melfa_rv2sdb_gazebo/CMakeFiles/CMakeOutput.log".\n'}
+[10.387406] (melfa_rv2sdb_gazebo) CommandEnded: {'returncode': 1}
+[10.402584] (-) TimerEvent: {}
+[10.475846] (melfa_rv2sdb_gazebo) JobEnded: {'identifier': 'melfa_rv2sdb_gazebo', 'rc': 1}
+[10.502926] (-) TimerEvent: {}
+[10.603829] (-) TimerEvent: {}
+[10.704715] (-) TimerEvent: {}
+[10.805698] (-) TimerEvent: {}
+[10.908296] (-) TimerEvent: {}
+[11.009416] (-) TimerEvent: {}
+[11.110777] (-) TimerEvent: {}
+[11.211875] (-) TimerEvent: {}
+[11.314226] (-) TimerEvent: {}
+[11.417281] (-) TimerEvent: {}
+[11.520052] (-) TimerEvent: {}
+[11.622695] (-) TimerEvent: {}
+[11.725659] (-) TimerEvent: {}
+[11.828037] (-) TimerEvent: {}
+[11.932719] (-) TimerEvent: {}
+[12.033966] (-) TimerEvent: {}
+[12.137359] (-) TimerEvent: {}
+[12.240800] (-) TimerEvent: {}
+[12.344590] (-) TimerEvent: {}
+[12.446796] (-) TimerEvent: {}
+[12.548511] (-) TimerEvent: {}
+[12.651549] (-) TimerEvent: {}
+[12.752932] (-) TimerEvent: {}
+[12.854582] (-) TimerEvent: {}
+[12.957932] (-) TimerEvent: {}
+[13.061526] (-) TimerEvent: {}
+[13.163125] (-) TimerEvent: {}
+[13.266086] (-) TimerEvent: {}
+[13.369776] (-) TimerEvent: {}
+[13.471592] (-) TimerEvent: {}
+[13.576607] (-) TimerEvent: {}
+[13.680655] (-) TimerEvent: {}
+[13.784557] (-) TimerEvent: {}
+[13.888679] (-) TimerEvent: {}
+[13.994054] (-) TimerEvent: {}
+[14.098658] (-) TimerEvent: {}
+[14.203834] (-) TimerEvent: {}
+[14.305610] (-) TimerEvent: {}
+[14.408032] (-) TimerEvent: {}
+[14.510651] (-) TimerEvent: {}
+[14.613171] (-) TimerEvent: {}
+[14.714318] (-) TimerEvent: {}
+[14.815313] (-) TimerEvent: {}
+[14.915976] (-) TimerEvent: {}
+[15.016891] (-) TimerEvent: {}
+[15.120761] (-) TimerEvent: {}
+[15.223217] (-) TimerEvent: {}
+[15.325333] (-) TimerEvent: {}
+[15.427660] (-) TimerEvent: {}
+[15.530360] (-) TimerEvent: {}
+[15.633557] (-) TimerEvent: {}
+[15.734874] (-) TimerEvent: {}
+[15.837260] (-) TimerEvent: {}
+[15.940120] (-) TimerEvent: {}
+[16.043430] (-) TimerEvent: {}
+[16.145528] (-) TimerEvent: {}
+[16.247947] (-) TimerEvent: {}
+[16.350601] (-) TimerEvent: {}
+[16.453013] (-) TimerEvent: {}
+[16.555990] (-) TimerEvent: {}
+[16.659094] (-) TimerEvent: {}
+[16.761852] (-) TimerEvent: {}
+[16.862801] (-) TimerEvent: {}
+[16.963791] (-) TimerEvent: {}
+[17.065415] (-) TimerEvent: {}
+[17.170365] (-) TimerEvent: {}
+[17.271602] (-) TimerEvent: {}
+[17.374852] (-) TimerEvent: {}
+[17.478242] (-) TimerEvent: {}
+[17.581397] (-) TimerEvent: {}
+[17.685000] (-) TimerEvent: {}
+[17.788633] (-) TimerEvent: {}
+[17.890998] (-) TimerEvent: {}
+[17.993809] (-) TimerEvent: {}
+[18.095993] (-) TimerEvent: {}
+[18.198801] (-) TimerEvent: {}
+[18.299987] (-) TimerEvent: {}
+[18.401403] (-) TimerEvent: {}
+[18.501933] (-) TimerEvent: {}
+[18.603536] (-) TimerEvent: {}
+[18.704136] (-) TimerEvent: {}
+[18.804986] (-) TimerEvent: {}
+[18.905478] (-) TimerEvent: {}
+[19.006796] (-) TimerEvent: {}
+[19.107554] (-) TimerEvent: {}
+[19.208014] (-) TimerEvent: {}
+[19.309002] (-) TimerEvent: {}
+[19.410399] (-) TimerEvent: {}
+[19.512149] (-) TimerEvent: {}
+[19.616658] (-) TimerEvent: {}
+[19.717937] (-) TimerEvent: {}
+[19.819083] (-) TimerEvent: {}
+[19.921838] (-) TimerEvent: {}
+[20.024755] (-) TimerEvent: {}
+[20.127334] (-) TimerEvent: {}
+[20.231770] (-) TimerEvent: {}
+[20.335267] (-) TimerEvent: {}
+[20.438514] (-) TimerEvent: {}
+[20.541711] (-) TimerEvent: {}
+[20.644753] (-) TimerEvent: {}
+[20.747151] (-) TimerEvent: {}
+[20.847887] (-) TimerEvent: {}
+[20.950080] (-) TimerEvent: {}
+[21.052524] (-) TimerEvent: {}
+[21.153254] (-) TimerEvent: {}
+[21.254085] (-) TimerEvent: {}
+[21.355794] (-) TimerEvent: {}
+[21.458963] (-) TimerEvent: {}
+[21.561841] (-) TimerEvent: {}
+[21.664247] (-) TimerEvent: {}
+[21.767025] (-) TimerEvent: {}
+[21.869905] (-) TimerEvent: {}
+[21.972299] (-) TimerEvent: {}
+[22.075218] (-) TimerEvent: {}
+[22.178391] (-) TimerEvent: {}
+[22.281492] (-) TimerEvent: {}
+[22.385060] (-) TimerEvent: {}
+[22.487747] (-) TimerEvent: {}
+[22.590694] (-) TimerEvent: {}
+[22.693812] (-) TimerEvent: {}
+[22.796763] (-) TimerEvent: {}
+[22.899337] (-) TimerEvent: {}
+[23.002826] (-) TimerEvent: {}
+[23.105853] (-) TimerEvent: {}
+[23.208016] (-) TimerEvent: {}
+[23.308526] (-) TimerEvent: {}
+[23.410599] (-) TimerEvent: {}
+[23.513044] (-) TimerEvent: {}
+[23.616403] (-) TimerEvent: {}
+[23.719650] (-) TimerEvent: {}
+[23.821443] (-) TimerEvent: {}
+[23.924247] (-) TimerEvent: {}
+[24.027826] (-) TimerEvent: {}
+[24.130718] (-) TimerEvent: {}
+[24.233373] (-) TimerEvent: {}
+[24.335655] (-) TimerEvent: {}
+[24.437989] (-) TimerEvent: {}
+[24.540505] (-) TimerEvent: {}
+[24.643188] (-) TimerEvent: {}
+[24.744723] (-) TimerEvent: {}
+[24.847199] (-) TimerEvent: {}
+[24.950031] (-) TimerEvent: {}
+[25.052627] (-) TimerEvent: {}
+[25.154375] (-) TimerEvent: {}
+[25.256578] (-) TimerEvent: {}
+[25.357817] (-) TimerEvent: {}
+[25.459166] (-) TimerEvent: {}
+[25.561111] (-) TimerEvent: {}
+[25.663396] (-) TimerEvent: {}
+[25.766485] (-) TimerEvent: {}
+[25.868846] (-) TimerEvent: {}
+[25.972057] (-) TimerEvent: {}
+[26.075152] (-) TimerEvent: {}
+[26.177973] (-) TimerEvent: {}
+[26.280007] (-) TimerEvent: {}
+[26.382641] (-) TimerEvent: {}
+[26.485078] (-) TimerEvent: {}
+[26.588512] (-) TimerEvent: {}
+[26.690843] (-) TimerEvent: {}
+[26.793900] (-) TimerEvent: {}
+[26.896993] (-) TimerEvent: {}
+[26.999627] (-) TimerEvent: {}
+[27.103038] (-) TimerEvent: {}
+[27.206000] (-) TimerEvent: {}
+[27.308677] (-) TimerEvent: {}
+[27.411724] (-) TimerEvent: {}
+[27.513047] (-) TimerEvent: {}
+[27.614002] (-) TimerEvent: {}
+[27.715747] (-) TimerEvent: {}
+[27.816211] (-) TimerEvent: {}
+[27.916599] (-) TimerEvent: {}
+[28.018118] (-) TimerEvent: {}
+[28.118982] (-) TimerEvent: {}
+[28.221282] (-) TimerEvent: {}
+[28.322972] (-) TimerEvent: {}
+[28.425949] (-) TimerEvent: {}
+[28.528847] (-) TimerEvent: {}
+[28.631865] (-) TimerEvent: {}
+[28.734983] (-) TimerEvent: {}
+[28.837311] (-) TimerEvent: {}
+[28.940516] (-) TimerEvent: {}
+[29.042242] (-) TimerEvent: {}
+[29.144815] (-) TimerEvent: {}
+[29.248045] (-) TimerEvent: {}
+[29.350429] (-) TimerEvent: {}
+[29.452622] (-) TimerEvent: {}
+[29.555523] (-) TimerEvent: {}
+[29.656873] (-) TimerEvent: {}
+[29.758217] (-) TimerEvent: {}
+[29.860203] (-) TimerEvent: {}
+[29.964201] (-) TimerEvent: {}
+[30.046039] (melfa_rv2sdb_description) StderrLine: {'line': b'\x1b[31mCMake Error at CMakeLists.txt:11 (find_package):\n'}
+[30.046280] (melfa_rv2sdb_description) StderrLine: {'line': b'  By not providing "Findxacro.cmake" in CMAKE_MODULE_PATH this project has\n'}
+[30.046337] (melfa_rv2sdb_description) StderrLine: {'line': b'  asked CMake to find a package configuration file provided by "xacro", but\n'}
+[30.046383] (melfa_rv2sdb_description) StderrLine: {'line': b'  CMake did not find one.\n'}
+[30.046423] (melfa_rv2sdb_description) StderrLine: {'line': b'\n'}
+[30.046460] (melfa_rv2sdb_description) StderrLine: {'line': b'  Could not find a package configuration file provided by "xacro" with any of\n'}
+[30.046496] (melfa_rv2sdb_description) StderrLine: {'line': b'  the following names:\n'}
+[30.046532] (melfa_rv2sdb_description) StderrLine: {'line': b'\n'}
+[30.046567] (melfa_rv2sdb_description) StderrLine: {'line': b'    xacroConfig.cmake\n'}
+[30.046601] (melfa_rv2sdb_description) StderrLine: {'line': b'    xacro-config.cmake\n'}
+[30.046637] (melfa_rv2sdb_description) StderrLine: {'line': b'\n'}
+[30.046671] (melfa_rv2sdb_description) StderrLine: {'line': b'  Add the installation prefix of "xacro" to CMAKE_PREFIX_PATH or set\n'}
+[30.046707] (melfa_rv2sdb_description) StderrLine: {'line': b'  "xacro_DIR" to a directory containing one of the above files.  If "xacro"\n'}
+[30.046745] (melfa_rv2sdb_description) StderrLine: {'line': b'  provides a separate development package or SDK, be sure it has been\n'}
+[30.046778] (melfa_rv2sdb_description) StderrLine: {'line': b'  installed.\n'}
+[30.046811] (melfa_rv2sdb_description) StderrLine: {'line': b'\n'}
+[30.046843] (melfa_rv2sdb_description) StderrLine: {'line': b'\x1b[0m\n'}
+[30.046877] (melfa_rv2sdb_description) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[30.046921] (melfa_rv2sdb_description) StdoutLine: {'line': b'See also "/home/ivan/robot_ws/build/melfa_rv2sdb_description/CMakeFiles/CMakeOutput.log".\n'}
+[30.052203] (melfa_rv2sdb_description) JobEnded: {'identifier': 'melfa_rv2sdb_description', 'rc': 'SIGINT'}
+[30.064087] (-) EventReactorShutdown: {}

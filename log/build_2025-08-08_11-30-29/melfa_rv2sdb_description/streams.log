@@ -1,0 +1,25 @@
+[0.023s] Invoking command in '/home/ivan/robot_ws/build/melfa_rv2sdb_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ivan/robot_ws/build/melfa_rv2sdb_description -- -j16 -l16
+[0.074s] Invoked command in '/home/ivan/robot_ws/build/melfa_rv2sdb_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ivan/robot_ws/build/melfa_rv2sdb_description -- -j16 -l16
+[0.082s] Invoking command in '/home/ivan/robot_ws/build/melfa_rv2sdb_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ivan/robot_ws/build/melfa_rv2sdb_description
+[0.087s] -- Install configuration: ""
+[0.088s] -- Execute custom install script
+[0.089s] -- Up-to-date symlink: /home/ivan/robot_ws/install/melfa_rv2sdb_description/share/melfa_rv2sdb_description/urdf/melfa_rv2sdb.gazebo.xacro
+[0.089s] -- Up-to-date symlink: /home/ivan/robot_ws/install/melfa_rv2sdb_description/share/melfa_rv2sdb_description/urdf/melfa_rv2sdb.urdf.xacro
+[0.090s] -- Up-to-date symlink: /home/ivan/robot_ws/install/melfa_rv2sdb_description/share/melfa_rv2sdb_description/launch/display.launch.py
+[0.090s] -- Up-to-date symlink: /home/ivan/robot_ws/install/melfa_rv2sdb_description/share/melfa_rv2sdb_description/config/melfa_rv2sdb.rviz
+[0.090s] -- Up-to-date symlink: /home/ivan/robot_ws/install/melfa_rv2sdb_description/share/ament_index/resource_index/package_run_dependencies/melfa_rv2sdb_description
+[0.090s] -- Up-to-date symlink: /home/ivan/robot_ws/install/melfa_rv2sdb_description/share/ament_index/resource_index/parent_prefix_path/melfa_rv2sdb_description
+[0.090s] -- Up-to-date symlink: /home/ivan/robot_ws/install/melfa_rv2sdb_description/share/melfa_rv2sdb_description/environment/ament_prefix_path.sh
+[0.090s] -- Up-to-date symlink: /home/ivan/robot_ws/install/melfa_rv2sdb_description/share/melfa_rv2sdb_description/environment/ament_prefix_path.dsv
+[0.091s] -- Up-to-date symlink: /home/ivan/robot_ws/install/melfa_rv2sdb_description/share/melfa_rv2sdb_description/environment/path.sh
+[0.091s] -- Up-to-date symlink: /home/ivan/robot_ws/install/melfa_rv2sdb_description/share/melfa_rv2sdb_description/environment/path.dsv
+[0.091s] -- Up-to-date symlink: /home/ivan/robot_ws/install/melfa_rv2sdb_description/share/melfa_rv2sdb_description/local_setup.bash
+[0.091s] -- Up-to-date symlink: /home/ivan/robot_ws/install/melfa_rv2sdb_description/share/melfa_rv2sdb_description/local_setup.sh
+[0.091s] -- Up-to-date symlink: /home/ivan/robot_ws/install/melfa_rv2sdb_description/share/melfa_rv2sdb_description/local_setup.zsh
+[0.091s] -- Up-to-date symlink: /home/ivan/robot_ws/install/melfa_rv2sdb_description/share/melfa_rv2sdb_description/local_setup.dsv
+[0.091s] -- Symlinking: /home/ivan/robot_ws/install/melfa_rv2sdb_description/share/melfa_rv2sdb_description/package.dsv
+[0.097s] -- Up-to-date symlink: /home/ivan/robot_ws/install/melfa_rv2sdb_description/share/ament_index/resource_index/packages/melfa_rv2sdb_description
+[0.098s] -- Up-to-date symlink: /home/ivan/robot_ws/install/melfa_rv2sdb_description/share/melfa_rv2sdb_description/cmake/melfa_rv2sdb_descriptionConfig.cmake
+[0.098s] -- Up-to-date symlink: /home/ivan/robot_ws/install/melfa_rv2sdb_description/share/melfa_rv2sdb_description/cmake/melfa_rv2sdb_descriptionConfig-version.cmake
+[0.098s] -- Up-to-date symlink: /home/ivan/robot_ws/install/melfa_rv2sdb_description/share/melfa_rv2sdb_description/package.xml
+[0.099s] Invoked command in '/home/ivan/robot_ws/build/melfa_rv2sdb_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ivan/robot_ws/build/melfa_rv2sdb_description

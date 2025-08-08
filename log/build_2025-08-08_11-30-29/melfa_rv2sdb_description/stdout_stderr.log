@@ -1,0 +1,21 @@
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /home/ivan/robot_ws/install/melfa_rv2sdb_description/share/melfa_rv2sdb_description/urdf/melfa_rv2sdb.gazebo.xacro
+-- Up-to-date symlink: /home/ivan/robot_ws/install/melfa_rv2sdb_description/share/melfa_rv2sdb_description/urdf/melfa_rv2sdb.urdf.xacro
+-- Up-to-date symlink: /home/ivan/robot_ws/install/melfa_rv2sdb_description/share/melfa_rv2sdb_description/launch/display.launch.py
+-- Up-to-date symlink: /home/ivan/robot_ws/install/melfa_rv2sdb_description/share/melfa_rv2sdb_description/config/melfa_rv2sdb.rviz
+-- Up-to-date symlink: /home/ivan/robot_ws/install/melfa_rv2sdb_description/share/ament_index/resource_index/package_run_dependencies/melfa_rv2sdb_description
+-- Up-to-date symlink: /home/ivan/robot_ws/install/melfa_rv2sdb_description/share/ament_index/resource_index/parent_prefix_path/melfa_rv2sdb_description
+-- Up-to-date symlink: /home/ivan/robot_ws/install/melfa_rv2sdb_description/share/melfa_rv2sdb_description/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /home/ivan/robot_ws/install/melfa_rv2sdb_description/share/melfa_rv2sdb_description/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /home/ivan/robot_ws/install/melfa_rv2sdb_description/share/melfa_rv2sdb_description/environment/path.sh
+-- Up-to-date symlink: /home/ivan/robot_ws/install/melfa_rv2sdb_description/share/melfa_rv2sdb_description/environment/path.dsv
+-- Up-to-date symlink: /home/ivan/robot_ws/install/melfa_rv2sdb_description/share/melfa_rv2sdb_description/local_setup.bash
+-- Up-to-date symlink: /home/ivan/robot_ws/install/melfa_rv2sdb_description/share/melfa_rv2sdb_description/local_setup.sh
+-- Up-to-date symlink: /home/ivan/robot_ws/install/melfa_rv2sdb_description/share/melfa_rv2sdb_description/local_setup.zsh
+-- Up-to-date symlink: /home/ivan/robot_ws/install/melfa_rv2sdb_description/share/melfa_rv2sdb_description/local_setup.dsv
+-- Symlinking: /home/ivan/robot_ws/install/melfa_rv2sdb_description/share/melfa_rv2sdb_description/package.dsv
+-- Up-to-date symlink: /home/ivan/robot_ws/install/melfa_rv2sdb_description/share/ament_index/resource_index/packages/melfa_rv2sdb_description
+-- Up-to-date symlink: /home/ivan/robot_ws/install/melfa_rv2sdb_description/share/melfa_rv2sdb_description/cmake/melfa_rv2sdb_descriptionConfig.cmake
+-- Up-to-date symlink: /home/ivan/robot_ws/install/melfa_rv2sdb_description/share/melfa_rv2sdb_description/cmake/melfa_rv2sdb_descriptionConfig-version.cmake
+-- Up-to-date symlink: /home/ivan/robot_ws/install/melfa_rv2sdb_description/share/melfa_rv2sdb_description/package.xml

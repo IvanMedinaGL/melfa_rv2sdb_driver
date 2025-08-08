@@ -1,0 +1,32 @@
+[0.017s] Invoking command in '/home/ivan/robot_ws/build/melfa_rv2sdb_gazebo': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ivan/robot_ws/src/melfa_rv2sdb_gazebo -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ivan/robot_ws/install/melfa_rv2sdb_gazebo
+[0.076s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.201s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.229s] -- Found ros_gz_sim: 0.244.20 (/opt/ros/humble/share/ros_gz_sim/cmake)
+[0.624s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.634s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.650s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.671s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.691s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.768s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.773s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[14.824s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[18.339s] [31mCMake Error at CMakeLists.txt:11 (find_package):
+[18.339s]   By not providing "Findgazebo_plugins.cmake" in CMAKE_MODULE_PATH this
+[18.339s]   project has asked CMake to find a package configuration file provided by
+[18.339s]   "gazebo_plugins", but CMake did not find one.
+[18.339s] 
+[18.339s]   Could not find a package configuration file provided by "gazebo_plugins"
+[18.339s]   with any of the following names:
+[18.339s] 
+[18.339s]     gazebo_pluginsConfig.cmake
+[18.339s]     gazebo_plugins-config.cmake
+[18.339s] 
+[18.340s]   Add the installation prefix of "gazebo_plugins" to CMAKE_PREFIX_PATH or set
+[18.340s]   "gazebo_plugins_DIR" to a directory containing one of the above files.  If
+[18.340s]   "gazebo_plugins" provides a separate development package or SDK, be sure it
+[18.340s]   has been installed.
+[18.340s] 
+[18.340s] [0m
+[18.349s] -- Configuring incomplete, errors occurred!
+[18.349s] See also "/home/ivan/robot_ws/build/melfa_rv2sdb_gazebo/CMakeFiles/CMakeOutput.log".
+[18.356s] Invoked command in '/home/ivan/robot_ws/build/melfa_rv2sdb_gazebo' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ivan/robot_ws/src/melfa_rv2sdb_gazebo -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ivan/robot_ws/install/melfa_rv2sdb_gazebo

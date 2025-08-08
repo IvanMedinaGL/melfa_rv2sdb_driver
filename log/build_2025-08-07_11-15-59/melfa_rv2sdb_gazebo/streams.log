@@ -1,0 +1,35 @@
+[0.209s] Invoking command in '/home/ivan/robot_ws/build/melfa_rv2sdb_gazebo': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ivan/robot_ws/src/melfa_rv2sdb_gazebo -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ivan/robot_ws/install/melfa_rv2sdb_gazebo
+[0.698s] -- The C compiler identification is GNU 11.4.0
+[3.457s] -- The CXX compiler identification is GNU 11.4.0
+[5.775s] -- Detecting C compiler ABI info
+[6.386s] -- Detecting C compiler ABI info - done
+[6.393s] -- Check for working C compiler: /usr/bin/cc - skipped
+[6.396s] -- Detecting C compile features
+[6.401s] -- Detecting C compile features - done
+[6.411s] -- Detecting CXX compiler ABI info
+[6.951s] -- Detecting CXX compiler ABI info - done
+[6.959s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[6.959s] -- Detecting CXX compile features
+[6.960s] -- Detecting CXX compile features - done
+[6.996s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[7.372s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[7.492s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[17.008s] [31mCMake Error at CMakeLists.txt:10 (find_package):
+[17.009s]   By not providing "Findgazebo_ros.cmake" in CMAKE_MODULE_PATH this project
+[17.009s]   has asked CMake to find a package configuration file provided by
+[17.009s]   "gazebo_ros", but CMake did not find one.
+[17.010s] 
+[17.010s]   Could not find a package configuration file provided by "gazebo_ros" with
+[17.010s]   any of the following names:
+[17.011s] 
+[17.011s]     gazebo_rosConfig.cmake
+[17.011s]     gazebo_ros-config.cmake
+[17.011s] 
+[17.012s]   Add the installation prefix of "gazebo_ros" to CMAKE_PREFIX_PATH or set
+[17.012s]   "gazebo_ros_DIR" to a directory containing one of the above files.  If
+[17.012s]   "gazebo_ros" provides a separate development package or SDK, be sure it has
+[17.013s]   been installed.
+[17.013s] 
+[17.013s] [0m
+[17.013s] -- Configuring incomplete, errors occurred!
+[17.013s] See also "/home/ivan/robot_ws/build/melfa_rv2sdb_gazebo/CMakeFiles/CMakeOutput.log".
